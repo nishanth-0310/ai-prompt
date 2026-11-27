@@ -1,0 +1,182 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Prompt Generator</title>
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <!-- Header -->
+        <header class="header">
+            <div class="logo">✦ PromptCraft</div>
+            <span class="tagline">AI Prompt Generator for Students</span>
+        </header>
+
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="hero-icon">✧</div>
+            <h1>Create Smarter <span>AI Prompts</span></h1>
+            <p>
+                Turn your ideas into powerful AI prompts.
+                Fill in the details and let PromptCraft do the rest!
+            </p>
+        </section>
+
+        <!-- Main Content -->
+        <main class="main-content">
+
+            <!-- Input Section -->
+            <section class="input-section">
+
+                <div class="section-heading">
+                    <div>
+                        <h2>Build Your Prompt</h2>
+                        <p>Fill in the details below.</p>
+                    </div>
+                    <span class="step">STEP 01</span>
+                </div>
+
+                <form id="promptForm">
+
+                    <!-- Role -->
+                    <div class="form-group">
+                        <label for="role">🎯 Role</label>
+                        <input
+                            type="text"
+                            id="role"
+                            placeholder="e.g. Act as an experienced computer science teacher"
+                            required
+                        >
+                        <small>Who should the AI act as?</small>
+                    </div>
+
+                    <!-- Task -->
+                    <div class="form-group">
+                        <label for="task">📝 Task</label>
+                        <textarea
+                            id="task"
+                            rows="3"
+                            placeholder="e.g. Explain the concept of Artificial Intelligence"
+                            required
+                        ></textarea>
+                        <small>What do you want the AI to do?</small>
+                    </div>
+
+                    <!-- Context -->
+                    <div class="form-group">
+                        <label for="context">📚 Context</label>
+                        <textarea
+                            id="context"
+                            rows="3"
+                            placeholder="e.g. I am a first-year college student learning AI basics"
+                        ></textarea>
+                        <small>Provide background information.</small>
+                    </div>
+
+                    <!-- Constraints -->
+                    <div class="form-group">
+                        <label for="constraints">⚙️ Constraints</label>
+                        <textarea
+                            id="constraints"
+                            rows="3"
+                            placeholder="e.g. Use simple English and provide real-life examples"
+                        ></textarea>
+                        <small>What rules or limitations should AI follow?</small>
+                    </div>
+
+                    <!-- Output Format -->
+                    <div class="form-group">
+                        <label for="format">📋 Output Format</label>
+                        <select id="format">
+                            <option value="">Select output format</option>
+                            <option value="Bullet Points">Bullet Points</option>
+                            <option value="Paragraph">Paragraph</option>
+                            <option value="Step-by-Step Guide">Step-by-Step Guide</option>
+                            <option value="Table">Table</option>
+                            <option value="Essay">Essay</option>
+                            <option value="Code with Explanation">Code with Explanation</option>
+                            <option value="Presentation Slides">Presentation Slides</option>
+                        </select>
+                        <small>How should the AI present its answer?</small>
+                    </div>
+
+                    <!-- Buttons -->
+                    <div class="button-group">
+                        <button type="submit" class="generate-btn">
+                            ✨ Generate Prompt
+                        </button>
+
+                        <button type="button" id="sampleBtn" class="sample-btn">
+                            📌 Load Sample
+                        </button>
+
+                        <button type="button" id="clearBtn" class="clear-btn">
+                            ↻ Clear
+                        </button>
+                    </div>
+
+                </form>
+            </section>
+
+            <!-- Output Section -->
+            <section class="output-section">
+
+                <div class="section-heading">
+                    <div>
+                        <h2>Generated Prompt</h2>
+                        <p>Your professional AI prompt appears here.</p>
+                    </div>
+                    <span class="step">STEP 02</span>
+                </div>
+
+                <div class="output-box">
+                    <div class="output-header">
+                        <span>✦ Your Prompt</span>
+                        <span class="ready-status" id="status">Waiting...</span>
+                    </div>
+
+                    <div id="output" class="output-text">
+                        <div class="placeholder">
+                            <div class="placeholder-icon">✧</div>
+                            <h3>Your prompt will appear here</h3>
+                            <p>
+                                Fill in the form and click
+                                Generate Prompt to get started.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="output-footer">
+                        <span id="wordCount">0 words</span>
+                        <button id="copyBtn" class="copy-btn" type="button">
+                            📋 Copy Prompt
+                        </button>
+                    </div>
+                </div>
+
+            </section>
+
+        </main>
+
+        <!-- Footer -->
+        <footer>
+            <p>✦ PromptCraft | Designed for College Students</p>
+            <p>Build better prompts. Get better AI responses.</p>
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
